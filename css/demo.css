@@ -1,0 +1,4 @@
+.demo-banner{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#222;color:#fff;text-align:center;font:600 13px/1.3 Roboto,Arial,sans-serif;padding:8px 10px;letter-spacing:.5px;border-top:2px solid #f5a623}
+.brand-text{font-family:'Paprika',cursive;font-size:26px;color:#fff;line-height:1.2;display:inline-block;padding:12px 0;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.footer-logo .brand-text{font-size:32px}
+@media(max-width:480px){.brand-text{font-size:20px}}
